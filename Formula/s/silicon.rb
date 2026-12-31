@@ -1,8 +1,8 @@
 class Silicon < Formula
   desc "Create beautiful image of your source code"
   homepage "https://github.com/Aloxaf/silicon/"
-  url "https://github.com/Aloxaf/silicon/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "56e7f3be4118320b64e37a174cc2294484e27b019c59908c0a96680a5ae3ad58"
+  url "https://github.com/Aloxaf/silicon/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "265912240fd2a75cfea1538f711c844cf27b7dfe673e5b287d7aab9852702f7d"
   license "MIT"
 
   bottle do
